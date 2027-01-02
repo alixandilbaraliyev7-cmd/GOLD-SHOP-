@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOLD SHOP</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#080808;
+ color:white;
+ font-family:Arial,sans-serif;
+ text-align:center;
+}
+header{
+ padding:25px;
+ color:#d4af37;
+ font-size:30px;
+ font-weight:bold;
+ border-bottom:1px solid #d4af37;
+}
+.box{
+ margin:35px 20px;
+ padding:25px;
+ background:#151515;
+ border:1px solid #b99732;
+ border-radius:15px;
+}
+h2{color:#d4af37}
+input,select,button{
+ width:100%;
+ padding:15px;
+ margin:10px 0;
+ border-radius:8px;
+ border:1px solid #d4af37;
+ background:#080808;
+ color:white;
+ font-size:16px;
+}
+button{
+ background:#d4af37;
+ color:black;
+ font-weight:bold;
+}
+footer{color:#888;padding:20px}
+</style>
+</head>
+<body>
+
+<header>👑 GOLD SHOP</header>
+
+<div class="box">
+<h2>FREE FIRE DIAMONDS</h2>
+<p>Olmoslaringizni bizdan xarid qiling!</p>
+
+<input id="player" placeholder="Free Fire ID raqamingiz">
+
+<select id="diamond">
+<option value="100">100 Diamond</option>
+<option value="210">210 Diamond</option>
+<option value="530">530 Diamond</option>
+<option value="1080">1080 Diamond</option>
+<option value="2200">2200 Diamond</option>
+<option value="5600">5600 Diamond</option>
+</select>
+
+<button onclick="order()">BUY NOW</button>
+</div>
+
+<footer>© 2027 GOLD SHOP | All rights reserved</footer>
+
+<script>
+function order(){
+let id=document.getElementById('player').value;
+let diamond=document.getElementById('diamond').value;
+if(!id){
+alert("Free Fire ID kiriting!");
+return;
+}
+alert("Buyurtmangiz qabul qilindi! Telegram orqali bog'laning.");
+}
+</script>
+
+</body>
+</html>
